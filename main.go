@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/SaNog2/pokedexcli/internal"
+	"github.com/SaNog2/pokedex/internal"
 )
 
 var (
